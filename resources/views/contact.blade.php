@@ -6,7 +6,7 @@
 
 <section class="simple-page">
     <h1>Contato</h1>
-    <p>Esta é a página de contato.</p>
+    <p>Esta é a página de contato.aaa</p>
 
     <a href="{{ url('/') }}" class="btn-secondary">Voltar para home</a>
 </section>
